@@ -1,0 +1,81 @@
+{
+  "logistic_regression": {
+    "accuracy": 0.6759,
+    "roc_auc": 0.7381,
+    "report": {
+      "0": {
+        "precision": 0.7130620985010707,
+        "recall": 0.7115384615384616,
+        "f1-score": 0.7122994652406417,
+        "support": 468.0
+      },
+      "1": {
+        "precision": 0.628099173553719,
+        "recall": 0.6298342541436464,
+        "f1-score": 0.6289655172413793,
+        "support": 362.0
+      },
+      "accuracy": 0.6759036144578313,
+      "macro avg": {
+        "precision": 0.6705806360273949,
+        "recall": 0.670686357841054,
+        "f1-score": 0.6706324912410104,
+        "support": 830.0
+      },
+      "weighted avg": {
+        "precision": 0.6760059794276474,
+        "recall": 0.6759036144578313,
+        "f1-score": 0.675953815631325,
+        "support": 830.0
+      }
+    }
+  },
+  "random_forest": {
+    "accuracy": 0.6687,
+    "roc_auc": 0.7198,
+    "report": {
+      "0": {
+        "precision": 0.710239651416122,
+        "recall": 0.6965811965811965,
+        "f1-score": 0.703344120819849,
+        "support": 468.0
+      },
+      "1": {
+        "precision": 0.6172506738544474,
+        "recall": 0.6325966850828729,
+        "f1-score": 0.6248294679399727,
+        "support": 362.0
+      },
+      "accuracy": 0.6686746987951807,
+      "macro avg": {
+        "precision": 0.6637451626352847,
+        "recall": 0.6645889408320347,
+        "f1-score": 0.6640867943799109,
+        "support": 830.0
+      },
+      "weighted avg": {
+        "precision": 0.6696830130097048,
+        "recall": 0.6686746987951807,
+        "f1-score": 0.6691003806481439,
+        "support": 830.0
+      }
+    }
+  },
+  "churn_rate": 0.4359,
+  "customers_modelled": 3317,
+  "transactions_clean": 397884,
+  "customers": 4338,
+  "total_revenue_gbp": 8911407.9,
+  "period": [
+    "2010-12-01",
+    "2011-12-09"
+  ],
+  "segments": {
+    "Champions": 1121,
+    "Lost / hibernating": 1074,
+    "Needs attention": 843,
+    "Loyal": 614,
+    "At risk": 376,
+    "New / promising": 310
+  }
+}
